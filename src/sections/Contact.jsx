@@ -11,7 +11,7 @@ import Arrow from '../components/Arrow'
 import { site } from '../config/site'
 import { sectionReveals } from '../lib/reveal'
 
-const hasLinkedIn = site.linkedin && !site.linkedin.includes('YOUR-LINKEDIN')
+const hasLinkedIn = Boolean(site.linkedin)
 
 export default function Contact({ reduced }) {
   const root = useRef()
@@ -31,7 +31,7 @@ export default function Contact({ reduced }) {
   const links = [
     { k: 'email', v: site.email, href: `mailto:${site.email}` },
     { k: 'github', v: `github.com/${site.handle}`, href: site.github },
-    ...(hasLinkedIn ? [{ k: 'linkedin', v: site.linkedin.replace(/^https?:\/\/(www\.)?/, ''), href: site.linkedin }] : []),
+    ...(hasLinkedIn ? [{ k: 'linkedin', v: site.linkedin.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), href: site.linkedin }] : []),
   ]
 
   const field = 'w-full border-b border-line bg-transparent py-3 font-mono text-base text-ink outline-none transition-colors placeholder:text-mute/60 focus:border-lime'

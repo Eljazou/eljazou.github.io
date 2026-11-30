@@ -22,9 +22,8 @@ export const site = {
 
   email: 'eljazouly.abdessamad2003@gmail.com',
   github: 'https://github.com/Eljazou',
-  // TODO(LinkedIn): replace with your profile URL. While it still contains
-  // "YOUR-LINKEDIN" the LinkedIn link is hidden on the site.
-  linkedin: 'https://www.linkedin.com/in/YOUR-LINKEDIN',
+  // Leave empty to hide the LinkedIn link.
+  linkedin: 'https://www.linkedin.com/in/abdessamad-eljazouly/',
 
   siteUrl: 'https://eljazou.github.io/portfolio/',
 }

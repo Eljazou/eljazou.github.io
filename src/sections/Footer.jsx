@@ -49,7 +49,7 @@ export default function Footer() {
         </nav>
         <div className="label space-y-2 text-mute">
           <a href={site.github} target="_blank" rel="noreferrer" className="block hover:text-lime">[github]</a>
-          {!site.linkedin.includes('YOUR-LINKEDIN') && <a href={site.linkedin} target="_blank" rel="noreferrer" className="block hover:text-lime">[linkedin]</a>}
+          {site.linkedin && <a href={site.linkedin} target="_blank" rel="noreferrer" className="block hover:text-lime">[linkedin]</a>}
           <a href={`mailto:${site.email}`} className="block hover:text-lime">[email]</a>
         </div>
         <div className="flex flex-col items-start gap-4 md:items-end">

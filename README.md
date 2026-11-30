@@ -36,8 +36,8 @@ for a higher limit. If the API fails, the committed snapshot is kept.
 
 Everything personal is in **`src/config/site.js`**:
 
-- `site`: name, role, tagline, email, GitHub and LinkedIn links. The LinkedIn
-  link stays hidden until you replace `YOUR-LINKEDIN` with your profile URL.
+- `site`: name, role, tagline, email, GitHub and LinkedIn links. Leave
+  `linkedin` empty to hide it.
 - `about`: bio, "what I do" and "currently learning".
 - `skills`: grouped skills and their bar levels.
 - `featured`: the 4 to 6 repos shown as project cards. Set `title`,
