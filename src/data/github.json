@@ -1,0 +1,458 @@
+{
+  "fetchedAt": "2026-11-30T23:00:00Z",
+  "user": {
+    "login": "Eljazou",
+    "name": "Abdessamad El Jazouly",
+    "bio": null,
+    "avatar": "https://avatars.githubusercontent.com/u/167857821",
+    "url": "https://github.com/Eljazou",
+    "blog": null,
+    "publicRepos": 31,
+    "followers": null
+  },
+  "stats": {
+    "repos": 31,
+    "stars": 48
+  },
+  "topLanguages": [
+    {
+      "name": "Java",
+      "pct": 40.0
+    },
+    {
+      "name": "JavaScript",
+      "pct": 20.0
+    },
+    {
+      "name": "HTML",
+      "pct": 10.0
+    },
+    {
+      "name": "PHP",
+      "pct": 10.0
+    },
+    {
+      "name": "TypeScript",
+      "pct": 10.0
+    },
+    {
+      "name": "Python",
+      "pct": 6.7
+    },
+    {
+      "name": "Dart",
+      "pct": 3.3
+    }
+  ],
+  "repos": {
+    "pfa-facturation": {
+      "name": "pfa-facturation",
+      "description": null,
+      "url": "https://github.com/Eljazou/pfa-facturation",
+      "homepage": null,
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-07-01T09:08:09Z"
+    },
+    "coaching-fitness": {
+      "name": "coaching-fitness",
+      "description": "Plateforme web de coaching fitness intégrant un système de e-commerce.",
+      "url": "https://github.com/Eljazou/coaching-fitness",
+      "homepage": null,
+      "language": "HTML",
+      "languages": [
+        "HTML"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2025-07-03T10:45:36Z"
+    },
+    "tp0ElJazouly": {
+      "name": "tp0ElJazouly",
+      "description": null,
+      "url": "https://github.com/Eljazou/tp0ElJazouly",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-10-24T19:07:58Z"
+    },
+    "simulation-f1": {
+      "name": "simulation-f1",
+      "description": "Simulateur de Formule 1 vu de dessus en p5.js : steering behaviors de Craig Reynolds et réseau de neurones entraîné par neuroévolution.",
+      "url": "https://github.com/Eljazou/simulation-f1",
+      "homepage": "https://eljazou.github.io/simulation-f1/",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 2,
+      "topics": [
+        "formula1",
+        "javascript",
+        "neural-network",
+        "neuroevolution",
+        "p5js",
+        "simulation",
+        "steering-behaviors"
+      ],
+      "pushedAt": "2026-10-20T12:59:41Z"
+    },
+    "barberbook": {
+      "name": "barberbook",
+      "description": null,
+      "url": "https://github.com/Eljazou/barberbook",
+      "homepage": null,
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-06-26T23:53:50Z"
+    },
+    "charite": {
+      "name": "charite",
+      "description": "plateforme centralisée pour la gestion des actions de charité. ",
+      "url": "https://github.com/Eljazou/charite",
+      "homepage": null,
+      "language": "HTML",
+      "languages": [
+        "HTML"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-05-20T19:52:00Z"
+    },
+    "iaperformance": {
+      "name": "iaperformance",
+      "description": null,
+      "url": "https://github.com/Eljazou/iaperformance",
+      "homepage": null,
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-07-14T09:24:16Z"
+    },
+    "lsshopping": {
+      "name": "lsshopping",
+      "description": "site de e-commerce des ventes cosmetics",
+      "url": "https://github.com/Eljazou/lsshopping",
+      "homepage": null,
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-07-07T09:02:00Z"
+    },
+    "fitness-mobile-app": {
+      "name": "fitness-mobile-app",
+      "description": null,
+      "url": "https://github.com/Eljazou/fitness-mobile-app",
+      "homepage": null,
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-01-07T23:07:07Z"
+    },
+    "dev-mobile-project": {
+      "name": "dev-mobile-project",
+      "description": null,
+      "url": "https://github.com/Eljazou/dev-mobile-project",
+      "homepage": null,
+      "language": null,
+      "languages": [],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2025-10-29T17:04:35Z"
+    },
+    "fieldtech": {
+      "name": "fieldtech",
+      "description": null,
+      "url": "https://github.com/Eljazou/fieldtech",
+      "homepage": null,
+      "language": "HTML",
+      "languages": [
+        "HTML"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2025-08-12T11:48:44Z"
+    },
+    "esnax": {
+      "name": "esnax",
+      "description": null,
+      "url": "https://github.com/Eljazou/esnax",
+      "homepage": null,
+      "language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-07-21T16:49:26Z"
+    },
+    "VoxMate_Eljazouly_Abdessamad": {
+      "name": "VoxMate_Eljazouly_Abdessamad",
+      "description": "smartapp",
+      "url": "https://github.com/Eljazou/VoxMate_Eljazouly_Abdessamad",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-05-19T19:18:45Z"
+    },
+    "js-emp": {
+      "name": "js-emp",
+      "description": "web app with javascript to manage employes",
+      "url": "https://github.com/Eljazou/js-emp",
+      "homepage": null,
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2025-03-31T13:07:23Z"
+    },
+    "gestion-entreprise": {
+      "name": "gestion-entreprise",
+      "description": "web application for Employee Management",
+      "url": "https://github.com/Eljazou/gestion-entreprise",
+      "homepage": null,
+      "language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2025-03-31T12:21:14Z"
+    },
+    "new_esna": {
+      "name": "new_esna",
+      "description": null,
+      "url": "https://github.com/Eljazou/new_esna",
+      "homepage": null,
+      "language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-07-23T18:27:32Z"
+    },
+    "nasa": {
+      "name": "nasa",
+      "description": null,
+      "url": "https://github.com/Eljazou/nasa",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 2,
+      "topics": [],
+      "pushedAt": "2026-07-06T09:07:25Z"
+    },
+    "angular_activite_pratique": {
+      "name": "angular_activite_pratique",
+      "description": null,
+      "url": "https://github.com/Eljazou/angular_activite_pratique",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-28T01:07:12Z"
+    },
+    "tp2-eljazouly-25-26": {
+      "name": "tp2-eljazouly-25-26",
+      "description": null,
+      "url": "https://github.com/Eljazou/tp2-eljazouly-25-26",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-15T14:53:57Z"
+    },
+    "ebank_ms_app": {
+      "name": "ebank_ms_app",
+      "description": "developpement microservice",
+      "url": "https://github.com/Eljazou/ebank_ms_app",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-23T23:54:26Z"
+    },
+    "bank_sys": {
+      "name": "bank_sys",
+      "description": null,
+      "url": "https://github.com/Eljazou/bank_sys",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-28T01:22:59Z"
+    },
+    "tp4web-eljazouly-25-26": {
+      "name": "tp4web-eljazouly-25-26",
+      "description": null,
+      "url": "https://github.com/Eljazou/tp4web-eljazouly-25-26",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-27T02:34:16Z"
+    },
+    "Eljazou": {
+      "name": "Eljazou",
+      "description": null,
+      "url": "https://github.com/Eljazou/Eljazou",
+      "homepage": null,
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-30T16:05:02Z"
+    },
+    "f1animation": {
+      "name": "f1animation",
+      "description": "animated f1 website",
+      "url": "https://github.com/Eljazou/f1animation",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-06-29T13:40:58Z"
+    },
+    "pure-fit-shop": {
+      "name": "pure-fit-shop",
+      "description": null,
+      "url": "https://github.com/Eljazou/pure-fit-shop",
+      "homepage": null,
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2025-07-26T17:51:46Z"
+    },
+    "tp4-eljazouly-25-26": {
+      "name": "tp4-eljazouly-25-26",
+      "description": null,
+      "url": "https://github.com/Eljazou/tp4-eljazouly-25-26",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-27T02:31:34Z"
+    },
+    "microservices-demo": {
+      "name": "microservices-demo",
+      "description": null,
+      "url": "https://github.com/Eljazou/microservices-demo",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-28T01:31:35Z"
+    },
+    "eljazouly_app": {
+      "name": "eljazouly_app",
+      "description": null,
+      "url": "https://github.com/Eljazou/eljazouly_app",
+      "homepage": null,
+      "language": "Dart",
+      "languages": [
+        "Dart"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-28T15:26:19Z"
+    },
+    "tp2web-eljazouly-25-26": {
+      "name": "tp2web-eljazouly-25-26",
+      "description": null,
+      "url": "https://github.com/Eljazou/tp2web-eljazouly-25-26",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-26T22:16:55Z"
+    },
+    "tp3-eljazouly-25-26": {
+      "name": "tp3-eljazouly-25-26",
+      "description": null,
+      "url": "https://github.com/Eljazou/tp3-eljazouly-25-26",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-26T22:29:09Z"
+    },
+    "tp1ElJazouly": {
+      "name": "tp1ElJazouly",
+      "description": null,
+      "url": "https://github.com/Eljazou/tp1ElJazouly",
+      "homepage": null,
+      "language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "stars": 1,
+      "topics": [],
+      "pushedAt": "2026-11-05T17:18:48Z"
+    }
+  }
+}
