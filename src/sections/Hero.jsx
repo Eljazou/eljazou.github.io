@@ -69,8 +69,8 @@ export default function Hero({ ready, reduced, photo }) {
             <span className="h-2 w-2 bg-lime" /> {site.role} · {site.location}
           </p>
           <h1 data-intro className="invisible font-display uppercase leading-[0.86] tracking-tight text-ink">
-            <span data-name className="block text-[17vw] lg:text-[9.6vw]">{site.firstName}</span>
-            <span data-name className="block text-[17vw] lg:text-[9.6vw]">
+            <span data-name className="block whitespace-nowrap text-[17vw] lg:text-[min(9.6vw,172px)]">{site.firstName}</span>
+            <span data-name className="block whitespace-nowrap text-[17vw] lg:text-[min(9.6vw,172px)]">
               {site.lastName}
               <span className="text-lime">.</span>
             </span>
