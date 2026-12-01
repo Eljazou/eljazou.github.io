@@ -5,7 +5,7 @@ from section to section (sphere → initials → globe → tunnel → helix → 
 while the camera flies along a spline. Built with React, Three.js (React Three
 Fiber), custom GLSL, GSAP ScrollTrigger and Lenis.
 
-**Live:** https://eljazou.github.io/portfolio/
+**Live:** https://eljazou.github.io/ (also at https://eljazou.github.io/portfolio/)
 
 ## Stack
 
@@ -58,9 +58,11 @@ once a day so the repo data stays fresh.
 2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 3. Push to `main`. The site is published at `https://<user>.github.io/<repo>/`.
 
-The workflow sets `BASE_PATH` to `/<repo>/` so asset URLs work under that path.
-If you rename the repo, also update the canonical and Open Graph URLs in
-`index.html` and `site.siteUrl`.
+The workflow builds with `BASE_PATH=/` in a `<user>.github.io` repo (served at
+the root) and `BASE_PATH=/<repo>/` in any other repo, so asset URLs work either
+way. The same code is published from `Eljazou/eljazou.github.io` and
+`Eljazou/portfolio`. If the main address changes, update the canonical and Open
+Graph URLs in `index.html` and `site.siteUrl`.
 
 ### Vercel or Netlify
 

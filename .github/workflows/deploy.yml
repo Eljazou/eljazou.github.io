@@ -32,10 +32,11 @@ jobs:
         run: npm run fetch:github
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # A <user>.github.io repo is served from "/", any other repo from "/<repo>/".
       - name: Build
-        run: npm run build
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}/
+        run: |
+          if [[ "${{ github.event.repository.name }}" == *.github.io ]]; then export BASE_PATH=/; else export BASE_PATH=/${{ github.event.repository.name }}/; fi
+          npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -25,7 +25,7 @@ export const site = {
   // Leave empty to hide the LinkedIn link.
   linkedin: 'https://www.linkedin.com/in/abdessamad-eljazouly/',
 
-  siteUrl: 'https://eljazou.github.io/portfolio/',
+  siteUrl: 'https://eljazou.github.io/',
 }
 
 export const about = {
