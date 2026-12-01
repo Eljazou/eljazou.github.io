@@ -151,6 +151,7 @@ export const featured = [
     title: 'FacturaPro',
     description: 'Invoicing platform: VAT calculation, e-signature, QR verification, a draft to payment validation workflow, PDF and Excel export, analytics dashboards and Stripe subscriptions.',
     stack: ['React 19', 'Redux', 'Material UI', 'Firebase', 'Stripe'],
+    image: 'projects/pfa-facturation.webp',
   },
 ]
 
