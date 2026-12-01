@@ -81,9 +81,11 @@ export default function ProjectCard({ p, className = '', style }) {
             ))}
           </ul>
           <div className="mt-auto flex gap-5 pt-6">
-            <a href={p.url} target="_blank" rel="noreferrer" className="label flex items-center gap-2 text-ink hover:text-lime" data-cursor="code">
-              repo <Arrow />
-            </a>
+            {p.url && (
+              <a href={p.url} target="_blank" rel="noreferrer" className="label flex items-center gap-2 text-ink hover:text-lime" data-cursor="code">
+                repo <Arrow />
+              </a>
+            )}
             {p.demo && (
               <a href={p.demo} target="_blank" rel="noreferrer" className="label flex items-center gap-2 text-lime hover:text-pink" data-cursor="play">
                 live demo <Arrow />

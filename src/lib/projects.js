@@ -13,7 +13,8 @@ export function getProjects() {
       stack: f.stack ?? g.languages ?? [],
       language: g.language,
       stars: g.stars ?? 0,
-      url: g.url ?? `https://github.com/Eljazou/${f.repo}`,
+      // `url: null` in the config hides the code link (project not on GitHub).
+      url: f.url !== undefined ? f.url : g.url ?? `https://github.com/Eljazou/${f.repo}`,
       demo: f.demo ?? g.homepage ?? null,
       image: f.image ?? null,
       updated: g.pushedAt ? new Date(g.pushedAt).getFullYear() : null,

@@ -42,7 +42,7 @@ export default function Experience({ reduced }) {
           <span className="absolute bottom-0 left-[7px] top-2 w-px bg-line" aria-hidden="true" />
           <span data-spine className="absolute bottom-0 left-[7px] top-2 w-px origin-top bg-lime" aria-hidden="true" />
           {timeline.map((t) => (
-            <li key={t.title} data-item className="relative overflow-x-clip pb-14 pl-12 last:pb-0">
+            <li key={`${t.when}-${t.title}`} data-item className="relative overflow-x-clip pb-14 pl-12 last:pb-0">
               <span data-node className={`absolute left-0 top-1.5 h-[15px] w-[15px] border ${t.kind === 'Next' ? 'border-pink bg-pink' : 'border-lime bg-bg'}`} aria-hidden="true" />
               <div data-body className="border border-line bg-panel p-5 backdrop-blur-sm transition-colors hover:border-lime">
                 <p className="label flex flex-wrap justify-between gap-2">

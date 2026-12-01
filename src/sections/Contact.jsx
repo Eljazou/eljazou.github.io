@@ -30,6 +30,7 @@ export default function Contact({ reduced }) {
 
   const links = [
     { k: 'email', v: site.email, href: `mailto:${site.email}` },
+    ...(site.phone ? [{ k: 'phone', v: site.phone, href: `tel:${site.phone.replace(/\s/g, '')}` }] : []),
     { k: 'github', v: `github.com/${site.handle}`, href: site.github },
     ...(hasLinkedIn ? [{ k: 'linkedin', v: site.linkedin.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), href: site.linkedin }] : []),
   ]
@@ -49,7 +50,7 @@ export default function Contact({ reduced }) {
           <ul data-reveal className="mt-10 divide-y divide-line border-y border-line">
             {links.map((l) => (
               <li key={l.k}>
-                <a href={l.href} target={l.k === 'email' ? undefined : '_blank'} rel="noreferrer" className="group flex items-center justify-between gap-4 py-4" data-cursor>
+                <a href={l.href} target={l.k === 'email' || l.k === 'phone' ? undefined : '_blank'} rel="noreferrer" className="group flex items-center justify-between gap-4 py-4" data-cursor>
                   <span className="label w-24 text-mute">{l.k}</span>
                   <span className="min-w-0 flex-1 truncate font-mono text-sm text-ink transition-colors group-hover:text-lime md:text-base">{l.v}</span>
                   <Arrow className="h-4 w-4 text-lime transition-transform duration-500 group-hover:rotate-45" />
