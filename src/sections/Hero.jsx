@@ -58,7 +58,7 @@ export default function Hero({ ready, reduced, photo }) {
   }
   const onLeave = () => gsap.to(tilt.current, { rotateY: 0, rotateX: 0, duration: 1.2, ease: 'elastic.out(1, 0.5)' })
 
-  const topLang = github.topLanguages?.[0]?.name ?? 'Java'
+  const topLang = site.topLanguage ?? github.topLanguages?.[0]?.name ?? 'Java'
 
   return (
     <section id="top" ref={root} className="relative flex min-h-svh flex-col justify-end overflow-clip pt-24 pb-10 md:pb-14" aria-label="Introduction">

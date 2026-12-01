@@ -18,6 +18,8 @@ export const site = {
   tagline: 'I build full-stack apps and wire AI into them: computer vision pipelines, multi-agent assistants with local LLMs, and GPU kernels that make neural nets fly.',
   location: 'Casablanca, Morocco',
   timezone: 'Africa/Casablanca',
+  // Shown as "top language" in the hero (otherwise taken from GitHub stats).
+  topLanguage: 'Java',
   status: 'Open to a PFE internship (final-year engineering project)',
 
   email: 'eljazoulyabdessamad@gmail.com',
