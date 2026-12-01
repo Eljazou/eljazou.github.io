@@ -114,12 +114,14 @@ export const featured = [
     title: 'Eljazouly App',
     description: 'A 100% local multimodal AI assistant: multimodal RAG (PDF, images, tables, audio) with BGE-M3, CLIP and Qdrant, 3 LangGraph agents with MCP tools, and a 3D avatar you can video-call from Flutter or Telegram (lip sync, emotions, camera vision). Streaming voice pipeline answers in about 1 s.',
     stack: ['Flutter', 'FastAPI', 'LangGraph', 'MCP', 'Qdrant', 'Ollama', 'Three.js'],
+    image: 'projects/eljazouly_app.webp',
   },
   {
     repo: 'iaperformance',
     title: 'Workplace Vision',
     description: 'Internship at IAPerformance: a vision pipeline (detection, tracking, pose estimation) for behaviour analysis at work, YOLOv8-pose fine-tuned on the company cameras, and a Streamlit dashboard with 15 indicators backed by a Random Forest model.',
     stack: ['Python', 'YOLOv8', 'PyTorch', 'OpenCV', 'Streamlit', 'scikit-learn'],
+    image: 'projects/iaperformance.webp',
   },
   {
     repo: 'cuda-mlp',
@@ -127,6 +129,7 @@ export const featured = [
     title: 'MLP on GPU with CUDA',
     description: 'A 784→512→256→10 neural network (Fashion-MNIST) running on an RTX 3080: naive, tiled and fused GEMM kernels, shared-memory tiling (×3.6), fused bias + ReLU. Inference is ×7.5 faster than NumPy (1.6 TFLOPS), identical to the CPU on 10,000 images.',
     stack: ['Python', 'CUDA (Numba)', 'NumPy', 'Jupyter'],
+    image: 'projects/cuda-mlp.webp',
   },
   {
     repo: 'ebank_ms_app',
