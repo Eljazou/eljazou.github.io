@@ -7,6 +7,7 @@ import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { scrollTo } from '../lib/smoothScroll'
 import { site } from '../config/site'
+import { setMotion, motionOverride, systemPrefersReducedMotion } from '../lib/quality'
 
 const LINKS = [
   ['work', '#projects'],
@@ -26,7 +27,7 @@ function useClock() {
   return t
 }
 
-export default function Nav({ theme, onToggleTheme }) {
+export default function Nav({ theme, onToggleTheme, reduced }) {
   const bar = useRef()
   const time = useClock()
 
@@ -65,6 +66,19 @@ export default function Nav({ theme, onToggleTheme }) {
           <span className="label hidden text-mute md:inline" aria-label={`Local time in ${site.location}`}>
             {site.location.slice(0, 3).toUpperCase()} {time}
           </span>
+          {/* Shown when motion is off, or when the visitor overrode the system setting. */}
+          {(reduced || motionOverride() === 'on' || systemPrefersReducedMotion()) && (
+            <button
+              type="button"
+              onClick={() => setMotion(reduced)}
+              className={`label flex h-8 items-center gap-2 border px-3 transition-colors ${reduced ? 'border-lime bg-lime text-on-lime' : 'border-line text-ink hover:border-lime hover:text-lime'}`}
+              aria-label={reduced ? 'Turn animations on' : 'Turn animations off'}
+              data-cursor
+            >
+              <span className={`h-2 w-2 ${reduced ? 'bg-on-lime' : 'bg-lime'}`} />
+              {reduced ? 'enable animations' : 'motion: on'}
+            </button>
+          )}
           <button
             type="button"
             onClick={onToggleTheme}
