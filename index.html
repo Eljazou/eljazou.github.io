@@ -40,12 +40,6 @@
         if (q === 'dark' || q === 'light') localStorage.setItem('theme', q)
         var t = localStorage.getItem('theme')
         if (t) document.documentElement.dataset.theme = t
-        // ?motion=on|off, then the saved choice, then the system setting
-        var m = new URLSearchParams(location.search).get('motion')
-        if (m === 'on' || m === 'off') localStorage.setItem('motion', m)
-        m = localStorage.getItem('motion')
-        var reduce = m ? m === 'off' : matchMedia('(prefers-reduced-motion: reduce)').matches
-        if (reduce) document.documentElement.classList.add('reduce-motion')
       } catch (e) {}
     </script>
   </head>

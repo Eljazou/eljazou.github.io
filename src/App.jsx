@@ -18,7 +18,7 @@ import Projects from './sections/Projects'
 import Experience from './sections/Experience'
 import Contact from './sections/Contact'
 import Footer from './sections/Footer'
-import { getQuality, motionEnabled } from './lib/quality'
+import { getQuality } from './lib/quality'
 import { useIsMobile } from './lib/useIsoLayout'
 import { initSmoothScroll, getLenis } from './lib/smoothScroll'
 import { scrollState } from './lib/store'
@@ -30,8 +30,7 @@ const photo = `${import.meta.env.BASE_URL}portrait.webp`
 
 export default function App() {
   const [quality] = useState(getQuality)
-  const [reduced] = useState(() => !motionEnabled()) // no GSAP / Lenis / pinning
-  const with3D = quality !== 'off' // WebGL scene (needs motion and WebGL)
+  const reduced = quality === 'off'
   const mobile = useIsMobile()
   const [ready, setReady] = useState(false)
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'dark')
@@ -106,7 +105,7 @@ export default function App() {
         Skip to content
       </a>
       {!ready && <Preloader photo={photo} onDone={onLoaded} reduced={reduced} />}
-      {!with3D ? (
+      {reduced ? (
         <div className="scene-fallback" aria-hidden="true" />
       ) : (
         <Suspense fallback={<div className="scene-fallback" aria-hidden="true" />}>
@@ -115,7 +114,7 @@ export default function App() {
       )}
       <div className="overlay-fx" aria-hidden="true" />
       {!reduced && <Cursor />}
-      <Nav theme={theme} onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))} reduced={reduced} />
+      <Nav theme={theme} onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))} />
 
       <main id="main" ref={main} className="relative z-10">
         <div data-stage><Hero ready={ready} reduced={reduced} photo={photo} /></div>
